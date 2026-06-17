@@ -39,53 +39,93 @@
 To run this project locally, make sure you have Node.js and Expo CLI installed on your machine.
 
 ### 1. Clone the repository
-\\\ash
+```bash
 git clone https://github.com/foxsix93/PilahYuk.git
 cd PilahYuk
-\\\
+```
 
 ### 2. Install dependencies
-\\\ash
+```bash
 npm install
-\\\
+```
 
 ### 3. Start the application
-\\\ash
+```bash
 npm start
-\\\
-*(or run \
-pm run web\, \
-pm run android\, \
-pm run ios\ respectively)*
+```
+*(or run `npm run web`, `npm run android`, `npm run ios` respectively)*
 
 ## 📁 Project Structure
 
-\\\	ext
+```
 pilahyuk-rn/
-├─ App.js                      # Entry point: Fonts, Providers, and Navigation
-├─ src/
-│  ├─ theme.js                 # App-wide color palette and typography
-│  ├─ data.js                  # Mock data for waste items and educational content
-│  ├─ navigation/
-│  │  └─ RootNavigator.js      # Bottom Tabs (Home/Guide/Points) + Screen Stack
-│  ├─ components/
-│  │  ├─ TabBar.js             # Custom bottom tab bar
-│  │  ├─ ItemRow.js            # Reusable waste item row component
-│  │  └─ ProgressRing.js       # SVG-based progress ring
-│  └─ screens/
-│     ├─ HomeScreen.js
-│     ├─ SearchScreen.js
-│     ├─ CategoryScreen.js
-│     ├─ DetailScreen.js
-│     ├─ GuideScreen.js
-│     └─ PointsScreen.js
-\\\
+├─ 📄 App.js                        # Entry point: Font loading, GluestackUIProvider, Navigation setup
+├─ 📦 package.json                  # Project dependencies and npm scripts
+├─ ⚙️ babel.config.js               # Babel configuration for React Native
+├─ 🎨 app.json                      # Expo app configuration
+├─ 📚 README.md                     # Project documentation
+│
+├─ 📂 src/                          
+│  ├─ 🎨 theme.js                  # Color palette, typography system, design tokens
+│  ├─ 📋 data.js                    # Mock data: waste categories, items, educational content
+│  │
+│  ├─ 📂 navigation/
+│  │  └─ 🧭 RootNavigator.js       # Navigation setup: Bottom Tabs (Home/Guide/Points) + Native Stack
+│  │
+│  ├─ 📂 components/               # Reusable UI components
+│  │  ├─ 📑 TabBar.js              # Custom bottom tab navigation bar
+│  │  ├─ 📋 ItemRow.js             # Waste item list row component
+│  │  └─ 📊 ProgressRing.js        # SVG-based circular progress indicator
+│  │
+│  └─ 📂 screens/                  # App screen containers
+│     ├─ 🏠 HomeScreen.js          # Dashboard with search, challenges, and waste categories
+│     ├─ 🔍 SearchScreen.js        # Live search and filtering for waste items
+│     ├─ 🗂️ CategoryScreen.js       # Displays all items in a selected waste category
+│     ├─ 📄 DetailScreen.js        # Detailed sorting guide for specific waste items
+│     ├─ 📖 GuideScreen.js         # Educational content (3R principles, tips, schedules)
+│     └─ 🏆 PointsScreen.js        # Gamification: levels, streaks, missions, badges
+│
+└─ 🔧 .gitignore                    # Git exclusion file for node_modules, build files, etc.
+```
 
 ## 📝 Design Notes
 
-- Colors and typography are centralized in \src/theme.js\ to maintain brand consistency.
-- Waste data and educational articles are sourced from \src/data.js\ (can be easily replaced with an API).
-- Icons follow an organic, clear style using **Lucide**.
+- **Centralized Styling**: Colors and typography are centralized in `src/theme.js` to maintain brand consistency across the entire app.
+- **Mock Data**: Waste data and educational articles are sourced from `src/data.js` (can be easily replaced with a live API).
+- **Icon Style**: Icons follow an organic, clean aesthetic using **Lucide React Native** to align with the eco-friendly theme.
+- **Responsive Design**: Built with gluestack-ui for accessible, responsive components that work seamlessly across devices.
+
+---
+
+## 🔧 Available Scripts
+
+```bash
+npm start              # Start the Expo development server (interactive menu)
+npm run web           # Run the app in web browser
+npm run android       # Build and run on Android device/emulator
+npm run ios           # Build and run on iOS device/simulator
+```
+
+---
+
+## 🎯 Key Dependencies
+
+| Package | Purpose |
+|---------|---------|
+| `expo` | Mobile development framework |
+| `react-native` | Cross-platform mobile framework |
+| `@gluestack-ui/themed` | UI component library |
+| `@react-navigation/*` | Navigation system |
+| `react-native-svg` | SVG rendering |
+| `lucide-react-native` | Icon library |
+| `expo-font` | Custom fonts support |
+| `expo-splash-screen` | Splash screen management |
+
+---
+
+## 📞 Contact & Support
+
+For questions, suggestions, or contributions, feel free to reach out or open an issue on the [GitHub repository](https://github.com/foxsix93/PilahYuk).
 
 ---
 <div align="center">
