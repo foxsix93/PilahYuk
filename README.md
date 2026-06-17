@@ -123,9 +123,7 @@ npm run ios           # Build and run on iOS device/simulator
 
 ---
 
-## 📞 Contact & Support
 
-For questions, suggestions, or contributions, feel free to reach out or open an issue on the [GitHub repository](https://github.com/foxsix93/PilahYuk).
 
 ---
 <div align="center">
